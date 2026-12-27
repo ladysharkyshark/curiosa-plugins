@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "name": "Curiosa's own plugins",
+  "plugins": [
+    {
+      "id": "pornhub",
+      "name": "PornHub",
+      "key": "U0yRY5ghJemd2RPDZfQ5xWX/NCj/L0AwzvRkwa78BLYmCgkRFKnoXw8U",
+      "releases": [
+        {
+          "version": 1,
+          "api": "0.2"
+        }
+      ]
+    },
+    {
+      "id": "xhamster",
+      "name": "xHamster",
+      "key": "U0yRY5ghJemd2RPDZfQ5xWX/NCj/L0AwzvRkwa78BLYmCgkRFKnoXw8U",
+      "releases": [
+        {
+          "version": 1,
+          "api": "0.2"
+        }
+      ]
+    }
+  ]
+}
