@@ -10,6 +10,10 @@
         {
           "version": 1,
           "api": "0.2"
+        },
+        {
+          "version": 2,
+          "api": "0.3"
         }
       ]
     },
@@ -21,6 +25,21 @@
         {
           "version": 1,
           "api": "0.2"
+        },
+        {
+          "version": 2,
+          "api": "0.3"
+        }
+      ]
+    },
+    {
+      "id": "lewdex",
+      "name": "Lewdex",
+      "key": "U0yRY5ghJemd2RPDZfQ5xWX/NCj/L0AwzvRkwa78BLYmCgkRFKnoXw8U",
+      "releases": [
+        {
+          "version": 1,
+          "api": "0.3"
         }
       ]
     }
